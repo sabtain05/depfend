@@ -1,0 +1,60 @@
+{
+  "name": "depfend",
+  "version": "1.0.0",
+  "description": "Zero-dependency, local-first CLI and runtime shield that stops npm slopsquatting and import-time secret stealers.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "bin": {
+    "depfend": "./bin/depfend.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./shield": {
+      "types": "./types/index.d.ts",
+      "import": "./src/preload.js"
+    }
+  },
+  "files": [
+    "bin",
+    "src",
+    "types",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "security",
+    "npm",
+    "slopsquatting",
+    "supply-chain",
+    "firewall",
+    "sandbox",
+    "runtime-shield",
+    "zero-dependency",
+    "cli",
+    "malware"
+  ],
+  "author": "Sabtain Ali <sabtainalipk144@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sabtain05/depfend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sabtain05/depfend/issues"
+  },
+  "homepage": "https://github.com/sabtain05/depfend#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
